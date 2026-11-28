@@ -1,0 +1,192 @@
+{
+  "festival": {
+    "name": "Anhad 2026",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "timeZone": "Asia/Kolkata",
+    "venue": "GCET, Greater Noida",
+    "registrationUrl": "",
+    "organiserContactUrl": "",
+    "collegeContactUrl": "https://galgotiacollege.edu/contact",
+    "councilUrl": "https://galgotiacollege.edu/about-council",
+    "socialUrl": "https://www.instagram.com/galgotias_college_official/"
+  },
+  "days": [
+    {
+      "id": "aarambh",
+      "title": "Aarambh",
+      "theme": "The Beginning of Stories",
+      "date": "2026-12-01",
+      "description": "Books, authors and fresh literary voices open the festival. At the Kavi Sammelan, the poem finds its audience.",
+      "art": "aarambh.webp",
+      "alt": "An illuminated book, brass inkpot and feather quill on an ochre writing table."
+    },
+    {
+      "id": "samvaad",
+      "title": "Samvaad",
+      "theme": "The Art of Conversation",
+      "date": "2026-12-02",
+      "description": "A day for ideas in dialogue, from the Fourth Pillar of Democracy and Dastangoi to the music of Sufi Night.",
+      "art": "samvaad.webp",
+      "alt": "A storyteller and a listener seated together in a rose-coloured courtyard."
+    },
+    {
+      "id": "naad",
+      "title": "Naad",
+      "theme": "The Rhythm of Celebration",
+      "date": "2026-12-03",
+      "description": "Conscious living, freshers’ artistry and live performances bring the college together for the final day.",
+      "art": "naad.webp",
+      "alt": "A tanpura and tabla resting beneath a flowering tree."
+    }
+  ],
+  "events": [
+    {
+      "id": "galgotias-got-latent",
+      "title": "Galgotias Got Latent",
+      "day": "aarambh",
+      "kind": "Talent show",
+      "description": "An inter-college stage for comedy, mimicry, music, magic and unconventional talents.",
+      "time": "1:00 pm IST",
+      "venue": "GCET, Greater Noida",
+      "participation": "Solo performance. Aim for two minutes, with a three-minute maximum.",
+      "fee": "₹99",
+      "deadline": "30 Nov, 11:59 pm IST",
+      "registrationUrl": "https://unstop.com/o/cwfbAFv?utm_medium=Share&utm_source=ayushsac6707&utm_campaign=Competitions"
+    },
+    {
+      "id": "tark-vitark",
+      "title": "Tark Vitark",
+      "day": "aarambh",
+      "kind": "Debate",
+      "description": "Pairs take on a prepared motion, an impromptu debate and a final in which speakers switch sides.",
+      "time": "2:00 pm IST",
+      "venue": "GCET, Greater Noida",
+      "participation": "Two students per team, one team per college.",
+      "fee": "₹199 per team",
+      "deadline": "30 Nov, 11:59 pm IST",
+      "registrationUrl": "https://unstop.com/o/A3vOWtU?utm_medium=Share&utm_source=ayushsac6707&utm_campaign=Competitions"
+    },
+    {
+      "id": "kalamkaar",
+      "title": "Kalamkaar",
+      "day": "samvaad",
+      "kind": "Open mic",
+      "description": "Bring a poem, a story, a song or a comedy set to the open mic.",
+      "time": "11:00 am IST",
+      "venue": "GCET, Greater Noida",
+      "participation": "Solo entries from participating colleges. Performances are limited to two minutes.",
+      "fee": "₹99",
+      "deadline": "30 Nov, 11:59 pm IST",
+      "registrationUrl": "https://unstop.com/o/ATNnu2l?utm_medium=Share&utm_source=ayushsac6707&utm_campaign=Competitions"
+    },
+    {
+      "id": "suron-ki-syahi",
+      "title": "Suron Ki Syahi",
+      "day": "samvaad",
+      "kind": "Solo singing",
+      "description": "Sing in any language or genre with a karaoke track or one live accompanist.",
+      "time": "1:00 pm IST",
+      "venue": "GCET, Greater Noida",
+      "participation": "Solo vocal performance. Entrants can bring one instrumental accompanist.",
+      "fee": "₹100",
+      "deadline": "2 Dec, 4:00 pm IST",
+      "registrationUrl": "https://unstop.com/o/mDkYGLM?lb=Sm9PBVFX&utm_medium=Share&utm_source=ayushsac6707&utm_campaign=Competitions"
+    },
+    {
+      "id": "nrityaverse",
+      "title": "NrityaVerse",
+      "day": "samvaad",
+      "kind": "Solo dance",
+      "description": "Tell a story through two contrasting emotions in The Other Side of Me, a solo dance challenge.",
+      "time": "2:00 pm IST",
+      "venue": "GCET Campus 1",
+      "participation": "Exactly two minutes per solo performance. On-site registration is also available.",
+      "fee": "₹250",
+      "deadline": "2 Dec, 2:00 pm IST",
+      "registrationUrl": "https://unstop.com/o/uKhj90o?utm_medium=Share&utm_source=ayushsac6707&utm_campaign=Competitions"
+    },
+    {
+      "id": "kavi-sammelan",
+      "title": "Kavi Sammelan",
+      "day": "aarambh",
+      "kind": "Poetry",
+      "description": "Poets bring their verses to the gathering in a celebration of the spoken word.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    },
+    {
+      "id": "fourth-pillar",
+      "title": "Fourth Pillar of Democracy",
+      "day": "samvaad",
+      "kind": "Discussion",
+      "description": "A conversation on the press and its place in public life.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    },
+    {
+      "id": "dastangoi",
+      "title": "Dastangoi",
+      "day": "samvaad",
+      "kind": "Storytelling",
+      "description": "The art of oral storytelling takes the stage, carried by the teller’s voice and the listener’s imagination.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    },
+    {
+      "id": "sufi-night",
+      "title": "Sufi Night",
+      "day": "samvaad",
+      "kind": "Music",
+      "description": "An evening of Sufi music brings the second day’s conversations to a close.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    },
+    {
+      "id": "conscious-living",
+      "title": "Conscious living",
+      "day": "naad",
+      "kind": "Conversation",
+      "description": "The closing day makes room for reflection on the choices that shape everyday life.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    },
+    {
+      "id": "freshers-artistry",
+      "title": "Freshers’ artistry",
+      "day": "naad",
+      "kind": "Performance",
+      "description": "Freshers share their artistic voices as part of the final day’s music and performances.",
+      "time": "",
+      "venue": "",
+      "participation": ""
+    }
+  ],
+  "gallery": [
+    {
+      "id": "quill-poster",
+      "title": "The quill emblem",
+      "alt": "Anhad’s feather and calligraphic emblem on parchment, surrounded by burgundy floral ornament and two writers."
+    },
+    {
+      "id": "gilded-poster",
+      "title": "The gilded wordmark",
+      "alt": "Gold Anhad lettering on a red poster with a typewriter, lotus and antique brass objects."
+    },
+    {
+      "id": "emerald-poster",
+      "title": "Anhad in emerald",
+      "alt": "The gold Anhad wordmark and college crest set into a dark green poster with a colourful patterned border."
+    },
+    {
+      "id": "paper-poster",
+      "title": "Ink on paper",
+      "alt": "The black calligraphic Anhad wordmark and an architectural skyline on white paper, with coloured waves."
+    }
+  ]
+}
